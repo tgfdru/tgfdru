@@ -7,7 +7,7 @@ I build AI systems that are useful, explainable and honest about their limits, e
 - 🏆 **1st Place**, AI Incubator, King Abdulaziz University (TechHub, FCIT), for ResistAI Sentinel
 - 📄 **ArabicNLP 2026 author** (ACL, co-located with EMNLP), *Wajeh at AISA-ArabicFC*
 - 💼 Former co-op trainee, **Saudi Aramco IT**: AI tools and operational dashboards
-- 🎓 Final-year **Artificial Intelligence** student, University of Bisha
+- 🎓 **B.Sc. in Artificial Intelligence**, University of Bisha (2026)
 
 ---
 
@@ -47,3 +47,4 @@ A source-backed RAG assistant integrated into the Sheykak mobile app. **I built 
 ## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nader%20Alshehri-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nader-alshehri-15671b298)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nader--alshehri--ai-16161D?logo=netlify&logoColor=white)](https://nader-alshehri-ai.netlify.app)
